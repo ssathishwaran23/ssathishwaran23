@@ -1,32 +1,51 @@
-<h1 align="center">Hi 👋 I'm Sathishwaran Sasikumar</h1>
+<div align="center">
 
-<h3 align="center">
-Software Developer • Networking Engineer • Cybersecurity Enthusiast
-</h3>
+# Hi 👋 I'm Sathishwaran Sasikumar
 
-<p align="center">
+### Software Developer • Associate – Service Delivery • Networking • Cybersecurity
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3500&pause=1000&center=true&vCenter=true&width=900&lines=Associate+-+Service+Delivery;Software+Developer;ASP.NET+Core+Developer;Networking+Engineer;Cybersecurity+Learner;Always+Learning+New+Technologies"/>
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=26&duration=3500&pause=1000&center=true&vCenter=true&random=false&width=900&lines=Welcome+to+my+GitHub+Profile;ASP.NET+Core+Developer;Software+Engineer;Networking+%26+Cybersecurity+Enthusiast;Building+Enterprise+Applications;Always+Learning+Something+New"/>
 
-</p>
+<br>
+
+![](https://komarev.com/ghpvc/?username=ssathishwaran23&label=Profile+Views&color=0e75b6&style=for-the-badge)
+
+![](https://img.shields.io/github/followers/ssathishwaran23?logo=github&style=for-the-badge)
+
+![](https://img.shields.io/github/stars/ssathishwaran23?affiliations=OWNER&style=for-the-badge)
+
+</div>
 
 ---
 
-# 👨‍💻 About Me
+# 💎 About Me
 
-💼 Associate – Service Delivery @ Bluestone Consulting Pvt. Ltd.
+```yaml
+Name        : Sathishwaran Sasikumar
 
-🏢 Working with L&T EduTech Business Vertical
+Location    : Tiruchirappalli, Tamil Nadu, India
 
-🎓 B.E Computer Science Engineering
+Role        : Associate – Service Delivery
 
-🌍 Tiruchirappalli, Tamil Nadu, India
+Company     : Bluestone Consulting Pvt. Ltd.
 
-💻 Passionate about
+Client      : L&T EduTech
 
-✔ ASP.NET Core
+Degree      : B.E Computer Science Engineering
 
-✔ JavaScript
+Experience  : Software Development
+              Technical Support
+              IT Administration
+              Networking
+```
+
+---
+
+# 🚀 Current Focus
+
+✔ ASP.NET Core Development
+
+✔ Enterprise Applications
 
 ✔ SQL Server
 
@@ -34,11 +53,15 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 
 ✔ Cybersecurity
 
-✔ Enterprise Web Applications
+✔ Windows Server
+
+✔ Linux
+
+✔ Cloud Fundamentals
 
 ---
 
-# 🚀 Tech Stack
+# 💻 Technology Stack
 
 ### Languages
 
@@ -52,8 +75,6 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 
 </p>
 
----
-
 ### Frontend
 
 <p>
@@ -64,8 +85,6 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 
 </p>
 
----
-
 ### Backend
 
 <p>
@@ -73,8 +92,6 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 <img src="https://skillicons.dev/icons?i=dotnet"/>
 
 </p>
-
----
 
 ### Database
 
@@ -85,8 +102,6 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge"/>
 
 </p>
-
----
 
 ### Tools
 
@@ -106,21 +121,7 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 
 ---
 
-# 📂 Featured Projects
-
-🚀 SB Infotech Manpower Management
-
-🎓 Student Management System
-
-👤 User Management System
-
-🩸 Blood Group Prediction using Fingerprint
-
-🌐 Networking Labs
-
----
-
-# 📜 Certifications
+# 🏆 Certifications
 
 🏅 Cisco Networking Essentials
 
@@ -136,7 +137,21 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 
 ---
 
-# 📈 GitHub Stats
+# 📂 Featured Projects
+
+🚀 SB Infotech Manpower Management
+
+🎓 Student Management System
+
+👤 User Management System
+
+🩸 Blood Group Prediction using Fingerprint
+
+🌐 Networking Lab
+
+---
+
+# 📊 GitHub Analytics
 
 <p align="center">
 
@@ -152,7 +167,7 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ssathishwaran23&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=ssathishwaran23&theme=tokyonight"/>
 
 </p>
 
@@ -162,32 +177,73 @@ Software Developer • Networking Engineer • Cybersecurity Enthusiast
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ssathishwaran23&theme=onedark&row=2&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=ssathishwaran23&theme=algolia&column=4&row=2"/>
 
 </p>
 
 ---
 
-# 🐍 Contribution Snake
+# 📈 Activity Graph
 
-![snake gif](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ssathishwaran23&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 💼 Experience
+
+### Associate – Service Delivery
+
+📍 Bluestone Consulting Pvt. Ltd.
+
+🏢 Client : L&T EduTech
+
+- Enterprise Service Delivery
+- Client Support
+- Technical Documentation
+- IT Operations
+
+---
+
+# 🎯 Career Goal
+
+> To build enterprise software solutions while continuously growing in Software Engineering, Networking, Cloud Computing and Cybersecurity.
 
 ---
 
 # 📫 Connect With Me
 
-📧 ssathishwaran62@gmail.com
+<p>
 
-💼 LinkedIn
+<a href="mailto:ssathishwaran62@gmail.com">
 
-https://linkedin.com/in/sathishwaran-sasikumar-5a2b662b8
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
 
-🌐 GitHub
+</a>
 
-https://github.com/ssathishwaran23
+<a href="https://linkedin.com/in/sathishwaran-sasikumar-5a2b662b8">
+
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+
+</a>
+
+<a href="https://github.com/ssathishwaran23">
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+
+</a>
+
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile.
+<div align="center">
 
-Have a wonderful day ❤️
+### ⭐ Thank you for visiting my profile ⭐
+
+*"Code • Learn • Build • Grow"*
+
+</div>
