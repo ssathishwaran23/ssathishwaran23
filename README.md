@@ -4,7 +4,7 @@
 
 ### Software Developer • Associate – Service Delivery • Networking • Cybersecurity
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=26&duration=3500&pause=1000&center=true&vCenter=true&random=false&width=900&lines=Welcome+to+my+GitHub+Profile;Tehnical Support+ Engineer;Software+Engineer;Networking+%26+Cybersecurity+Enthusiast;Building+Enterprise+Applications;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=26&duration=3500&pause=1000&center=true&vCenter=true&random=false&width=900&lines=Welcome+to+my+GitHub+Profile;Tehnical+Support+ Engineer;Software+Engineer;Networking+%26+Cybersecurity+Enthusiast;Building+Enterprise+Applications;Always+Learning+Something+New"/>
 
 <br>
 
