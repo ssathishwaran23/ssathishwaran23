@@ -1,195 +1,110 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Sathishwaran Sasikumar</h1>
 
-# Hi 👋 I'm Sathishwaran Sasikumar
+<h3 align="center">
+IT & Networking Professional | Technical Support | Network Administration
+</h3>
 
-### Software Developer • Associate – Service Delivery • Networking • Cybersecurity
-
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=26&duration=3500&pause=1000&center=true&vCenter=true&random=false&width=900&lines=Welcome+to+my+GitHub+Profile;Tehnical+Support+ Engineer;Software+Engineer;Networking+%26+Cybersecurity+Enthusiast;Building+Enterprise+Applications;Always+Learning+Something+New"/>
-
-<br>
-
-![](https://komarev.com/ghpvc/?username=ssathishwaran23&label=Profile+Views&color=0e75b6&style=for-the-badge)
-
-![](https://img.shields.io/github/followers/ssathishwaran23?logo=github&style=for-the-badge)
-
-![](https://img.shields.io/github/stars/ssathishwaran23?affiliations=OWNER&style=for-the-badge)
-
-</div>
-
----
-
-# 💎 About Me
-
-```yaml
-Name        : Sathishwaran Sasikumar
-
-Location    : Tiruchirappalli, Tamil Nadu, India
-
-Role        : Associate – Service Delivery
-
-Company     : Bluestone Consulting Pvt. Ltd.
-
-Client      : L&T EduTech
-
-Degree      : B.E Computer Science Engineering
-
-Experience  : Software Development
-              Technical Support
-              IT Administration
-              Networking
-```
-
----
-
-# 🚀 Current Focus
-
-✔ ASP.NET Core Development
-
-✔ Enterprise Applications
-
-✔ SQL Server
-
-✔ Networking
-
-✔ Cybersecurity
-
-✔ Windows Server
-
-✔ Linux
-
-✔ Cloud Fundamentals
-
----
-
-# 💻 Technology Stack
-
-### Languages
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=cs"/>
-
-<img src="https://skillicons.dev/icons?i=java"/>
-
-<img src="https://skillicons.dev/icons?i=js"/>
-
-</p>
-
-### Frontend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-</p>
-
-### Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=dotnet"/>
-
-</p>
-
-### Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge"/>
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-
-<img src="https://skillicons.dev/icons?i=visualstudio"/>
-
-<img src="https://skillicons.dev/icons?i=linux"/>
-
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=ssathishwaran23&label=Profile%20Views&color=00e5ff&style=for-the-badge" />
 </p>
 
 ---
 
-# 🏆 Certifications
+# 👨‍💻 About Me
 
-🏅 Cisco Networking Essentials
+🎓 B.E. Computer Science Engineering
 
-🏅 Cisco Cybersecurity Essentials
+📍 Tiruchirappalli, Tamil Nadu, India
 
-🏅 Cisco Packet Tracer
+💼 Associate – Service Delivery
 
-🏅 Network Security Engineer
+🌐 Passionate about Networking, Technical Support, Windows Administration and Enterprise IT Infrastructure.
 
-🏅 HackerRank C#
+🚀 Currently learning
 
-🏅 HackerRank JavaScript
+- Cisco Networking
+- CCNA
+- Cybersecurity
+- Windows Server
+- Active Directory
+- Linux Administration
+
+---
+
+# 🌐 Portfolio
+
+### 🔗 Live Website
+
+**https://ssathishwaran23.github.io/sathishwaran-portfolio/**
+
+---
+
+# 🛠 Technical Skills
+
+## Networking
+
+- Cisco Packet Tracer
+- LAN Configuration
+- TCP/IP
+- VLAN
+- Routing
+- Switching
+- Network Troubleshooting
+
+## IT Infrastructure
+
+- Windows Installation
+- Technical Support
+- Desktop Support
+- PXE Boot
+- CBT Lab Management
+- System Administration
+
+## Programming
+
+- HTML5
+- CSS3
+- JavaScript
+- ASP.NET Core
+- C#
+- SQL Server
+
+## Tools
+
+- Git
+- GitHub
+- Visual Studio
+- VS Code
+- VMware
+- XAMPP
 
 ---
 
 # 📂 Featured Projects
 
-🚀 SB Infotech Manpower Management
+## 🖥 Enterprise Office Network
 
-🎓 Student Management System
-
-👤 User Management System
-
-🩸 Blood Group Prediction using Fingerprint
-
-🌐 Networking Lab
+Cisco Packet Tracer network simulation with VLANs, routing and switching.
 
 ---
 
-# 📊 GitHub Analytics
+## 🩸 Blood Group Prediction
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ssathishwaran23&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssathishwaran23&layout=compact&theme=tokyonight"/>
-
-</p>
+Machine Learning based fingerprint analysis using Python, OpenCV and TensorFlow.
 
 ---
 
-# 🔥 Contribution Streak
+## 👥 User Management System
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ssathishwaran23&theme=tokyonight"/>
-
-</p>
+ASP.NET Core authentication and SQL Server based web application.
 
 ---
 
-# 🏆 GitHub Trophy
+# 🏆 Certifications
 
-<p align="center">
+✅ Cisco Networking Essentials
 
-<img src="https://github-profile-trophy.vercel.app/?username=ssathishwaran23&theme=algolia&column=4&row=2"/>
-
-</p>
-
----
-
-# 📈 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ssathishwaran23&theme=tokyo-night"/>
-
-</p>
+✅ Cisco Cybersecurity Essentials
 
 ---
 
@@ -197,53 +112,73 @@ Experience  : Software Development
 
 ### Associate – Service Delivery
 
-📍 Bluestone Consulting Pvt. Ltd.
+Bluestone Consulting Pvt Ltd (L&T EduTech)
 
-🏢 Client : L&T EduTech
-
-- Enterprise Service Delivery
-- Client Support
-- Technical Documentation
-- IT Operations
-
----
-
-# 🎯 Career Goal
-
-> To build enterprise software solutions while continuously growing in Software Engineering, Networking, Cloud Computing and Cybersecurity.
+- Technical Support
+- Service Delivery
+- Documentation
+- CBT Lab Support
+- Client Coordination
 
 ---
 
-# 📫 Connect With Me
+### Technical Support & IT Administrator
 
-<p>
+Seshasayee Institute of Technology
 
-<a href="mailto:ssathishwaran62@gmail.com">
+- Windows Installation
+- Desktop Support
+- Network Troubleshooting
+- Lab Administration
 
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
+---
 
-</a>
+# 📊 GitHub Stats
 
-<a href="https://linkedin.com/in/sathishwaran-sasikumar-5a2b662b8">
+<p align="center">
 
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ssathishwaran23&show_icons=true&theme=tokyonight"/>
 
-</a>
-
-<a href="https://github.com/ssathishwaran23">
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-
-</a>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ssathishwaran23&theme=tokyonight"/>
 
 </p>
 
 ---
 
-<div align="center">
+# 📈 Most Used Languages
 
-### ⭐ Thank you for visiting my profile ⭐
+<p align="center">
 
-*"Code • Learn • Build • Grow"*
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssathishwaran23&layout=compact&theme=tokyonight"/>
 
-</div>
+</p>
+
+---
+
+# 📫 Connect With Me
+
+🌐 Portfolio
+
+https://ssathishwaran23.github.io/sathishwaran-portfolio/
+
+💼 LinkedIn
+
+(Add your LinkedIn URL)
+
+💻 GitHub
+
+https://github.com/ssathishwaran23
+
+---
+
+# ⭐ Quote
+
+> "Learning never stops. Every network solved is another step toward becoming an IT expert."
+
+---
+
+<p align="center">
+
+⭐ Thank you for visiting my profile ⭐
+
+</p>
