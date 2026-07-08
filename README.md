@@ -1,184 +1,174 @@
-<h1 align="center">Hi 👋, I'm Sathishwaran Sasikumar</h1>
+<h1 align="center">
+Hi 👋, I'm Sathishwaran Sasikumar
+</h1>
 
 <h3 align="center">
-IT & Networking Professional | Technical Support | Network Administration
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=IT+%26+Networking+Professional;Network+Administrator;Technical+Support+Engineer;Cisco+Networking+Learner;System+Administrator;Cybersecurity+Enthusiast;Always+Learning+New+Technologies" />
+
 </h3>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=ssathishwaran23&label=Profile%20Views&color=00e5ff&style=for-the-badge" />
+
+<img src="https://komarev.com/ghpvc/?username=ssathishwaran23&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/ssathishwaran23?style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/stars/ssathishwaran23?style=for-the-badge"/>
+
 </p>
 
 ---
 
-# 👨‍💻 About Me
+# 🚀 About Me
 
-🎓 B.E. Computer Science Engineering
+💻 Associate – Service Delivery
 
-📍 Tiruchirappalli, Tamil Nadu, India
+🌐 IT & Networking Professional
 
-💼 Associate – Service Delivery
+📍 Tiruchirappalli, Tamil Nadu
 
-🌐 Passionate about Networking, Technical Support, Windows Administration and Enterprise IT Infrastructure.
+🎓 B.E Computer Science Engineering
 
-🚀 Currently learning
+❤️ Passionate about
 
 - Cisco Networking
-- CCNA
+- Network Administration
+- Windows Administration
+- Technical Support
 - Cybersecurity
-- Windows Server
-- Active Directory
-- Linux Administration
+- Enterprise Infrastructure
 
 ---
 
-# 🌐 Portfolio
+# 🌍 Portfolio
 
-### 🔗 Live Website
+### 🔗 Live Portfolio
 
-**https://ssathishwaran23.github.io/sathishwaran-portfolio/**
+https://ssathishwaran23.github.io/sathishwaran-portfolio/
 
 ---
 
-# 🛠 Technical Skills
+# ⚡ Tech Stack
 
 ## Networking
 
+<p>
+
+<img src="https://skillicons.dev/icons?i=linux"/>
+
+<img src="https://skillicons.dev/icons?i=windows"/>
+
+<img src="https://skillicons.dev/icons?i=bash"/>
+
+</p>
+
 - Cisco Packet Tracer
-- LAN Configuration
-- TCP/IP
+- LAN
 - VLAN
+- TCP/IP
 - Routing
 - Switching
 - Network Troubleshooting
 
-## IT Infrastructure
-
-- Windows Installation
-- Technical Support
-- Desktop Support
-- PXE Boot
-- CBT Lab Management
-- System Administration
+---
 
 ## Programming
 
-- HTML5
-- CSS3
-- JavaScript
-- ASP.NET Core
-- C#
-- SQL Server
+<p>
 
-## Tools
+<img src="https://skillicons.dev/icons?i=html"/>
 
-- Git
-- GitHub
-- Visual Studio
-- VS Code
-- VMware
-- XAMPP
+<img src="https://skillicons.dev/icons?i=css"/>
+
+<img src="https://skillicons.dev/icons?i=js"/>
+
+<img src="https://skillicons.dev/icons?i=dotnet"/>
+
+<img src="https://skillicons.dev/icons?i=git"/>
+
+<img src="https://skillicons.dev/icons?i=github"/>
+
+<img src="https://skillicons.dev/icons?i=vscode"/>
+
+</p>
 
 ---
 
 # 📂 Featured Projects
 
-## 🖥 Enterprise Office Network
+🖥 Enterprise Office Network
 
-Cisco Packet Tracer network simulation with VLANs, routing and switching.
+🩸 Blood Group Prediction
 
----
+👥 User Management System
 
-## 🩸 Blood Group Prediction
-
-Machine Learning based fingerprint analysis using Python, OpenCV and TensorFlow.
-
----
-
-## 👥 User Management System
-
-ASP.NET Core authentication and SQL Server based web application.
+🌐 Personal Portfolio Website
 
 ---
 
 # 🏆 Certifications
 
-✅ Cisco Networking Essentials
+🏅 Cisco Networking Essentials
 
-✅ Cisco Cybersecurity Essentials
-
----
-
-# 💼 Experience
-
-### Associate – Service Delivery
-
-Bluestone Consulting Pvt Ltd (L&T EduTech)
-
-- Technical Support
-- Service Delivery
-- Documentation
-- CBT Lab Support
-- Client Coordination
+🏅 Cisco Cybersecurity Essentials
 
 ---
 
-### Technical Support & IT Administrator
-
-Seshasayee Institute of Technology
-
-- Windows Installation
-- Desktop Support
-- Network Troubleshooting
-- Lab Administration
-
----
-
-# 📊 GitHub Stats
+# 📈 GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ssathishwaran23&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ssathishwaran23&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ssathishwaran23&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ssathishwaran23&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📈 Most Used Languages
+# 📊 Most Used Languages
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssathishwaran23&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssathishwaran23&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📫 Connect With Me
+# 📈 Contribution Graph
 
-🌐 Portfolio
+<p align="center">
 
-https://ssathishwaran23.github.io/sathishwaran-portfolio/
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ssathishwaran23&theme=tokyo-night&hide_border=true"/>
 
-💼 LinkedIn
-
-(Add your LinkedIn URL)
-
-💻 GitHub
-
-https://github.com/ssathishwaran23
+</p>
 
 ---
 
-# ⭐ Quote
+# 🌐 Connect With Me
 
-> "Learning never stops. Every network solved is another step toward becoming an IT expert."
+<p align="center">
+
+<a href="https://github.com/ssathishwaran23">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="[https://www.linkedin.com/in/sathishwaran-sasikumar-5a2b662b8/)">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://ssathishwaran23.github.io/sathishwaran-portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge"/>
+</a>
+
+</p>
 
 ---
 
 <p align="center">
 
-⭐ Thank you for visiting my profile ⭐
+⭐ "Turning Networks into Reliable Infrastructure, One Connection at a Time."
 
 </p>
